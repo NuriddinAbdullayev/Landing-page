@@ -1,0 +1,44 @@
+/* SECTION-3 */
+.section-3 .container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+
+.section-3 .container .ads {
+  position: relative;
+}
+
+.section-3 .container .ads h2 {
+  width: 481px;
+  height: 112px;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 auto;
+}
+
+.section-3 .container .ads p {
+  width: 450px;
+  height: 120px;
+  color: #7D7987;
+  line-height: 30px;
+  font-size: 18px;
+}
+
+.section-3 .container .ads button {
+  width: 200px;
+  height: 60px;
+  border: 2px solid #458FF6;
+  border-radius: 55px;
+  background-color: white;
+  color: #458FF6;
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: 32px;
+}
+
+.section-3 .container .ads img {
+  position: absolute;
+  left: 500px;
+  top: 400px;
+}

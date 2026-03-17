@@ -1,0 +1,33 @@
+/* SECTION-1 */
+.section-1 .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-1 .container .about h1 {
+  font-size: 48px;
+  width: 447px;
+  height: 112px;
+}
+
+.section-1 .container .about p {
+  font-size: 21px;
+  line-height: 32px;
+  width: 445px;
+  height: 96px;
+  color: #7D7987;
+  margin-top: 32px;
+  margin-bottom: 48px;
+}
+
+.section-1 .container .about button {
+  background-color: #458FF6;
+  border: none;
+  border-radius: 55px;
+  width: 200px;
+  height: 56px;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}

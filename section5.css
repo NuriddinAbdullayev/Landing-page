@@ -1,0 +1,79 @@
+/* SECTION-5 */
+.section-5 .container {
+  margin-top: 100px;
+}
+
+.section-5 .container .customer {
+  background: #2A7B9B;
+  background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(90, 152, 242, 1) 100%);
+  width: 1120px;
+  height: 425px;
+  border-radius: 24px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.section-5 .container .customer img {
+  position: absolute;
+  top: 180px;
+  left: 120px;
+}
+
+.section-5 .container .customer h2 {
+  width: 522px;
+  height: 48px;
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+  margin: 0 auto;
+  position: relative;
+  top: 48px;
+}
+
+.section-5 .container .customer .customer-example {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} 
+
+.section-5 .container .customer .customer-example .customer-description {
+  position: relative;
+  top: 150px;
+  left: 300px;
+}
+
+.section-5 .container .customer .customer-example .comment {
+  position: relative;
+  top: 150px;
+  right: 50px;
+}
+
+.section-5 .container .customer h3  {
+  width: 184px;
+  height: 48px;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.section-5 .container .customer h4 {
+  width: 119px;
+  height: 48px;
+  font-weight: 400;
+  font-size: 18px;
+  color: white;
+}
+
+.section-5 .container .customer .customer-example div p {
+  width: 420px;
+  height: 120px;
+  font-size: 19px;
+  line-height: 30px;
+  font-weight: 400;
+  color: white;
+}
+
+.section-5 .container .nav-mover-container {
+  margin-left: 565px;
+  margin-top: 56px;
+}

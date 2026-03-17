@@ -1,0 +1,55 @@
+.content-container {
+  width: 1600px;
+  height: 432px;
+  background: #5A98F2;
+  background: linear-gradient(90deg, rgba(90, 152, 242, 1) 0%, rgba(103, 195, 243, 1) 100%);
+  margin-top: 100px;
+  padding: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+footer .container .content-container div h5 span {
+  color: #5B9BF3;
+  border-radius: 50%;
+  background-color: white;
+  font-weight: 700;
+  font-size: 26px;
+  padding: 8px 16px;
+  margin-right: 8px;
+}
+
+footer .container .content-container div {
+  display: grid;
+  row-gap: 16px;
+}
+
+footer .container .content-container div h5 {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+footer .container .content-container div .p1 {
+  width: 391px;
+  height: 81px;
+  font-size: 18px;
+  font-weight: 300;
+  color: white;
+  margin-top: 24px;
+}
+
+footer .container .content-container div .p2 {
+  font-size: 16px;
+  font-weight: 300;
+  color: white;
+  margin-top: 32px;
+}
+
+footer .container .content-container div p {
+  color: white;
+  font-size: 18px;
+  font-weight: 300;
+
+}
